@@ -15,6 +15,7 @@ Suno tracks for Benny and the Jets FLOW button.
 - `yo-benny.mp3` — Yo Benny!
 - `oily-jet-airlines.mp3` — Oily Jet Airlines
 - `benny-theme.mp3` — Benny Theme
+- `scorepals.mp3` — Scorepals
 
 ## hold/
 Previous tracks, kept so they can be restored:
